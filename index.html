@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>OBMC LP</title>
+
+
+ <!-- Bootstrap CSS (CDN) -->
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+ <!-- Internal CSS: small custom styles (colors, fonts, spacing) -->
+ <style>
+   :root {
+     --obmc-blue: #1f4e8c;
+     --obmc-pink: #f4c6d3;
+     --obmc-yellow: #fff3b8;
+     --obmc-sky: #d6eefb;
+   }
+
+
+   body {
+     font-family: "Gill Sans", "Trebuchet MS", Arial, sans-serif;
+     color: #2b2b2b;
+   }
+
+
+   .navbar {
+     border-bottom: 4px solid var(--obmc-blue);
+   }
+
+
+   .navbar-brand {
+     color: var(--obmc-blue) !important;
+     font-weight: 700;
+     line-height: 1.1;
+   }
+
+
+   .nav-link.active {
+     color: var(--obmc-blue) !important;
+     font-weight: 700;
+   }
+
+
+   .btn-obmc {
+     background-color: var(--obmc-blue);
+     color: #fff;
+     border-radius: 50px;
+     padding: 8px 24px;
+   }
+
+
+   .btn-obmc:hover {
+     background-color: #163a68;
+     color: #fff;
+   }
+
+
+   .section-title {
+     color: var(--obmc-blue);
+     font-weight: 700;
+   }
+
+
+   .hero {
+     background: linear-gradient(135deg, var(--obmc-sky), var(--obmc-yellow) 60%, var(--obmc-pink));
+   }
+
+
+   .card-img-top,
+   .carousel-item img {
+     object-fit: cover;
+     height: 220px;
+   }
+
+
+   .carousel-item img {
+     height: 380px;
+   }
+
+
+   .program-card:hover,
+   .campus-card:hover {
+     transform: translateY(-4px);
+     transition: transform 0.2s;
+   }
+
+
+   footer {
+     background-color: var(--obmc-blue);
+     color: #fff;
+   }
+
+
+   footer a {
+     color: #fff;
+     text-decoration: none;
+   }
+
+
+   footer a:hover {
+     text-decoration: underline;
+   }
+ </style>
+</head>
+
+
+<body>
+
+
+ <!-- ===== NAVIGATION BAR ===== -->
+ <nav class="navbar navbar-expand-lg bg-light shadow-sm">
+   <div class="container">
+     <a class="navbar-brand" href="index.html">
+       Operation Brotherhood<br>Montessori Center
+     </a>
+
+
+     <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+       data-bs-target="#obmcNav" aria-controls="obmcNav" aria-expanded="false"
+       aria-label="Toggle navigation">
+       <span class="navbar-toggler-icon"></span>
+     </button>
+
+
+     <div class="collapse navbar-collapse" id="obmcNav">
+       <ul class="navbar-nav ms-auto align-items-lg-center">
+         <li class="nav-item"><a class="nav-link active" href="index.html">Home Page</a></li>
+         <li class="nav-item"><a class="nav-link" href="courses.html">Courses Offer</a></li>
+         <li class="nav-item"><a class="nav-link" href="enroll.html">Enroll Now</a></li>
+         <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+         <li class="nav-item"><a class="nav-link" href="members.html">About the Group Member</a></li>
+       </ul>
+     </div>
+   </div>
+ </nav>
+
+
+ <!-- ===== HERO / WELCOME BANNER ===== -->
+ <header class="hero py-5">
+   <div class="container text-center">
+     <h2 class="section-title fs-4">O.B. Montessori Center</h2>
+     <h1 class="section-title display-5 mb-3">Educating Future Leaders</h1>
+     <p class="lead mx-auto" style="max-width: 700px;">
+       At Operation Brotherhood Montessori Center, each child is nurtured in the
+       holistic method of Dr. Maria Montessori.
+     </p>
+     <a href="enroll.html" class="btn btn-obmc mt-2">Enroll Now</a>
+   </div>
+ </header>
+
+
+ <!-- ===== CAROUSEL ===== -->
+ <section class="container my-5">
+   <div id="obmcCarousel" class="carousel slide shadow rounded overflow-hidden" data-bs-ride="carousel">
+     <div class="carousel-indicators">
+       <button type="button" data-bs-target="#obmcCarousel" data-bs-slide-to="0" class="active" aria-label="Slide 1"></button>
+       <button type="button" data-bs-target="#obmcCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+       <button type="button" data-bs-target="#obmcCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+     </div>
+
+
+     <div class="carousel-inner">
+       <div class="carousel-item active">
+         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXReEKzNqYgoGJ1hpYeh2TUGdB7Qyq_6vgcXskGJsHIHTQTFxiso6ICY--&s=10" class="d-block w-100" alt="Students learning together in class">
+         <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+           <h5>Learning Together</h5>
+           <p>Hands-on lessons that make every child curious.</p>
+         </div>
+       </div>
+       <div class="carousel-item">
+         <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/053bbc8c-f68a-4a6f-ac1e-73adfc595e01/HOME+1+-+RAF08085.jpg" class="d-block w-100" alt="A Montessori classroom">
+         <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+           <h5>Prepared Environment</h5>
+           <p>Classrooms designed for independence and creativity.</p>
+         </div>
+       </div>
+       <div class="carousel-item">
+         <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/0bd933b3-baff-49ad-a136-becbc219422a/JAR_3796a.jpg" class="d-block w-100" alt="OBMC community">
+         <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+           <h5>One OBMC Community</h5>
+           <p>Five campuses, one shared mission.</p>
+         </div>
+       </div>
+     </div>
+
+
+     <button class="carousel-control-prev" type="button" data-bs-target="#obmcCarousel" data-bs-slide="prev">
+       <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+       <span class="visually-hidden">Previous</span>
+     </button>
+     <button class="carousel-control-next" type="button" data-bs-target="#obmcCarousel" data-bs-slide="next">
+       <span class="carousel-control-next-icon" aria-hidden="true"></span>
+       <span class="visually-hidden">Next</span>
+     </button>
+   </div>
+ </section>
+
+
+ <!-- ===== ABOUT OBMC ===== -->
+ <section class="container my-5">
+   <div class="row justify-content-center">
+     <div class="col-lg-8 text-center">
+       <h2 class="section-title mb-3">About OBMC</h2>
+       <p>Welcome to the O.B. Montessori Center in the Philippines!</p>
+       <p>
+         We are a progressive pre-k to 12 co-educational school, offering a viable
+         alternative to international schools. At OBMC, we blend tradition and
+         innovation to prepare a child for life.
+       </p>
+       <p>
+         Our mission is to transform our students into self-developing and productive
+         individuals who can succeed, direct, and influence the future of an
+         ever-changing world.
+       </p>
+       <p>
+         Explore our programs and discover the vibrant community that makes OBMC a
+         unique place for a child to grow and develop.
+       </p>
+     </div>
+   </div>
+ </section>
+
+
+ <!-- ===== PROGRAMS (Bootstrap cards) ===== -->
+ <section class="bg-light py-5">
+   <div class="container">
+     <h2 class="section-title text-center mb-4">Programs</h2>
+
+
+     <div class="row g-4 justify-content-center">
+       <div class="col-12 col-sm-6 col-lg-4">
+         <a href="courses.html" class="text-decoration-none text-dark">
+         <div class="card h-100 shadow program-card">
+           <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/48d1c8ef-6412-4b7b-81fe-a50d7f1189d6/Casa+-+Admission+Requirements" onerror="this.onerror=null;this.src='https://placehold.co/600x400/d6eefb/1f4e8c?text=Casa'" class="card-img-top" alt="Casa classroom">
+           <div class="card-body text-center">
+             <h5 class="card-title mb-0">Casa <small class="text-muted fw-normal">(Ages 3–5)</small></h5>
+           </div>
+         </div>
+         </a>
+       </div>
+
+
+       <div class="col-12 col-sm-6 col-lg-4">
+         <a href="courses.html" class="text-decoration-none text-dark">
+         <div class="card h-100 shadow program-card">
+           <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/053bbc8c-f68a-4a6f-ac1e-73adfc595e01/HOME+1+-+RAF08085.jpg" class="card-img-top" alt="Primary Grade School classroom">
+           <div class="card-body text-center">
+             <h5 class="card-title mb-0">Primary Grade School <small class="text-muted fw-normal">(Ages 6–8)</small></h5>
+           </div>
+         </div>
+         </a>
+       </div>
+
+
+       <div class="col-12 col-sm-6 col-lg-4">
+         <a href="courses.html" class="text-decoration-none text-dark">
+         <div class="card h-100 shadow program-card">
+           <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/308f6785-a4ae-4970-a7ef-8a3236344bff/JAR_2646a.jpg" class="card-img-top" alt="Intermediate Grade School classroom">
+           <div class="card-body text-center">
+             <h5 class="card-title mb-0">Intermediate Grade School <small class="text-muted fw-normal">(Ages 9–12)</small></h5>
+           </div>
+         </div>
+         </a>
+       </div>
+
+
+       <div class="col-12 col-sm-6 col-lg-4">
+         <a href="courses.html" class="text-decoration-none text-dark">
+         <div class="card h-100 shadow program-card">
+           <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/4069ea7e-83d6-4367-8825-71aa1ad6b88d/JUNIOR+HIGH+SCHOOL+PROGRAM+-+HERO+IMAGE+-+JAR_3329a.jpg" class="card-img-top" alt="Junior High School classroom">
+           <div class="card-body text-center">
+             <h5 class="card-title mb-0">Junior High School <small class="text-muted fw-normal">(Ages 13–16)</small></h5>
+           </div>
+         </div>
+         </a>
+       </div>
+
+
+       <div class="col-12 col-sm-6 col-lg-4">
+         <a href="courses.html" class="text-decoration-none text-dark">
+         <div class="card h-100 shadow program-card">
+           <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/0bd933b3-baff-49ad-a136-becbc219422a/JAR_3796a.jpg" class="card-img-top" alt="Senior High School classroom">
+           <div class="card-body text-center">
+             <h5 class="card-title mb-0">Senior High School <small class="text-muted fw-normal">(Ages 17–18)</small></h5>
+           </div>
+         </div>
+         </a>
+       </div>
+     </div>
+
+
+     <div class="text-center mt-4">
+       <a href="courses.html" class="btn btn-obmc">See All Courses</a>
+     </div>
+   </div>
+ </section>
+
+
+ <!-- ===== CAMPUSES ===== -->
+ <section class="container my-5">
+   <h2 class="section-title text-center mb-3">Campuses</h2>
+   <p class="text-center mx-auto mb-4" style="max-width: 650px;">
+     Our campuses offer accessible, high-quality Montessori education in a nurturing
+     environment for learning, creativity, and development. Come and visit our
+     facilities to experience what each OBMC campus can offer your child and family.
+   </p>
+
+
+   <div class="row g-4 justify-content-center">
+     <div class="col-12 col-sm-6 col-lg-4">
+       <div class="card h-100 shadow campus-card">
+         <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/51bf9a1b-c4fc-42b1-abe6-945af52780da/OBMC+MONTESSORI+AN+1+-+AY+2026+FA.jpg" class="card-img-top" alt="Angeles campus">
+         <div class="card-body text-center"><h5 class="card-title mb-0">Angeles</h5></div>
+       </div>
+     </div>
+
+
+     <div class="col-12 col-sm-6 col-lg-4">
+       <div class="card h-100 shadow campus-card">
+         <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/9804865a-f6de-47d0-b463-c569491b9621/OBMC+MONTESSORI+FV+1+-+AY+2026+FA.jpg" class="card-img-top" alt="Fairview campus">
+         <div class="card-body text-center"><h5 class="card-title mb-0">Fairview</h5></div>
+       </div>
+     </div>
+
+
+     <div class="col-12 col-sm-6 col-lg-4">
+       <div class="card h-100 shadow campus-card">
+         <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/affba656-d015-4b96-a8ba-3ef5bbbc2c39/OBMC+MONTESSORI+GH+-+AY+2026+FA.jpg" class="card-img-top" alt="Greenhills campus">
+         <div class="card-body text-center"><h5 class="card-title mb-0">Greenhills</h5></div>
+       </div>
+     </div>
+
+
+     <div class="col-12 col-sm-6 col-lg-4">
+       <div class="card h-100 shadow campus-card">
+         <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/352a0ac0-0b3f-4d5f-af98-59c07cc35012/OBMC+MONTESSORI+LP+2+-+AY+2026+FA.jpg" class="card-img-top" alt="Las Piñas campus">
+         <div class="card-body text-center"><h5 class="card-title mb-0">Las Piñas</h5></div>
+       </div>
+     </div>
+
+
+     <div class="col-12 col-sm-6 col-lg-4">
+       <div class="card h-100 shadow campus-card">
+         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbAIlG8hoMbnVC0UoryLnt2ieQH2qKf36bVOK7dv0kDA&s=10" class="card-img-top" alt="Sta. Ana campus">
+         <div class="card-body text-center"><h5 class="card-title mb-0">Sta. Ana</h5></div>
+       </div>
+     </div>
+   </div>
+ </section>
+
+
+ <!-- ===== FOOTER ===== -->
+ <footer class="py-4 mt-5">
+   <div class="container">
+     <div class="row gy-3">
+       <div class="col-md-6">
+         <h5 class="fw-bold">Operation Brotherhood<br>Montessori Center</h5>
+         <p class="mb-0 small">Educating future leaders since day one.</p>
+       </div>
+
+
+       <div class="col-6 col-md-3">
+         <h6 class="fw-bold">Location</h6>
+         <ul class="list-unstyled small mb-0">
+           <li>Angeles City, Pampanga</li>
+           <li>Fairview, Quezon City</li>
+           <li>Greenhills, San Juan City</li>
+           <li>B.F. Homes, Las Piñas City</li>
+           <li>Sta. Ana, Manila City</li>
+         </ul>
+       </div>
+
+
+       <div class="col-6 col-md-3">
+         <h6 class="fw-bold">Contact</h6>
+         <ul class="list-unstyled small mb-0">
+           <li>+63 2 8722 9120 to 26</li>
+           <li><a href="mailto:info@obmontessori.edu.ph">info@obmontessori.edu.ph</a></li>
+           <li class="mt-2"><a href="contact.html">Send us a message</a></li>
+         </ul>
+       </div>
+     </div>
+
+
+     <hr class="border-light">
+     <p class="text-center small mb-0">&copy; 2026 OBMC Website Project &ndash; ICT 9 Group Project</p>
+   </div>
+ </footer>
+
+
+ <!-- Bootstrap JS Bundle (CDN) -->
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

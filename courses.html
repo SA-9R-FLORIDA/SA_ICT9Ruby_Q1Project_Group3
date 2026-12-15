@@ -1,0 +1,463 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses Offered - O.B. Montessori Center</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --obmc-blue: #1f4e8c;
+      --obmc-pink: #f4c6d3;
+      --obmc-yellow: #fff3b8;
+      --obmc-sky: #d6eefb;
+    }
+
+    body {
+      font-family: "Gill Sans", "Trebuchet MS", Arial, sans-serif;
+      color: #2b2b2b;
+    }
+
+    .navbar {
+      border-bottom: 4px solid var(--obmc-blue);
+    }
+
+    .navbar-brand {
+      color: var(--obmc-blue) !important;
+      font-weight: 700;
+    }
+
+    .section-title {
+      color: var(--obmc-blue);
+      font-weight: 700;
+    }
+
+    .program-card {
+      border: none;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.2s;
+    }
+
+    .program-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .program-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .program-img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      border-radius: 16px;
+    }
+
+    .btn-obmc {
+      background-color: var(--obmc-blue);
+      color: white;
+      border-radius: 50px;
+      padding: 8px 24px;
+    }
+
+    .btn-obmc:hover {
+      background-color: #163a68;
+      color: white;
+    }
+
+    footer {
+      background-color: var(--obmc-blue);
+      color: white;
+    }
+
+    footer a {
+      color: white;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg bg-light shadow-sm">
+  <div class="container">
+
+    <a class="navbar-brand" href="index.html">
+      Operation Brotherhood<br>Montessori Center
+    </a>
+
+    <button class="navbar-toggler" type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#obmcNav"
+      aria-controls="obmcNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="obmcNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Home Page</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link active" href="courses.html">Courses Offer</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="enroll.html">Enroll Now</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact Us</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="members.html">About the Group Member</a>
+        </li>
+
+        <li class="nav-item ms-lg-3">
+          <a class="btn btn-primary" href="enroll.html">Apply Now</a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="py-4 border-bottom bg-white">
+  <div class="container">
+    <h1 class="h3 section-title">Courses &amp; Programs Offered</h1>
+    <p class="mb-0 text-muted">
+      Casa, Grade School, Junior High School, and Senior High School
+    </p>
+  </div>
+</header>
+
+
+<section class="py-5 bg-light">
+  <div class="container">
+
+    <h2 class="section-title text-center mb-4">Our Programs</h2>
+
+    <div class="row g-4 justify-content-center">
+
+      <div class="col-md-4">
+        <a href="#casa" class="card program-card text-dark text-decoration-none">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU7qElvbaxUSvP0me5okAcLwAruT5Be4HptaR7fcaEOw&s=10" alt="Casa">
+          <div class="card-body text-center">
+            <h5>Casa (Ages 3-5)</h5>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-md-4">
+        <a href="#primary" class="card program-card text-dark text-decoration-none">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGdXXX5WSeYxfSGY_27YzuSbCNUJvuygmYQXpmsBWY4w&s" alt="Primary">
+          <div class="card-body text-center">
+            <h5>Primary Grade School (Ages 6-8)</h5>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-md-4">
+        <a href="#intermediate" class="card program-card text-dark text-decoration-none">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6_T-wA8ylkkYx9p3xh24FPxJHLWe8AkLDUCPprgWGhQ&s=10" alt="Intermediate">
+          <div class="card-body text-center">
+            <h5>Intermediate Grade School (Ages 9-12)</h5>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-md-4">
+        <a href="#jhs" class="card program-card text-dark text-decoration-none">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNQD6Q_SVRJZ0wAJAvtVxaFjaD8BaumKeSvT2Lh5CQ-Q&s" alt="Junior High">
+          <div class="card-body text-center">
+            <h5>Junior High School (Ages 13-16)</h5>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-md-4">
+        <a href="#shs" class="card program-card text-dark text-decoration-none">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGLhnhRdoz4ilm57AFJQqD1i-tGWrkjz1oTMmK3Z9jVg&s=10" alt="Senior High">
+          <div class="card-body text-center">
+            <h5>Senior High School (Ages 17-18)</h5>
+          </div>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<main>
+
+<section id="casa" class="py-5 border-bottom">
+  <div class="container">
+
+    <div class="text-center mx-auto mb-4" style="max-width:780px">
+      <h2 class="section-title">Casa Program</h2>
+      <h5 class="text-muted">(Pre-Kindergarten to Kindergarten)</h5>
+
+      <p>
+        The Casa Program encourages the transformation of children
+        from ages 3 to 5 as they consciously and willingly learn
+        from their environment. The students form their personalities
+        and develop their will and intelligence, using their senses
+        to explore, discover, and manipulate the Montessori materials
+        in the prepared environment.
+      </p>
+    </div>
+
+    <div class="row g-3 mb-4">
+
+      <div class="col-md-4">
+        <img class="program-img"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU7qElvbaxUSvP0me5okAcLwAruT5Be4HptaR7fcaEOw&s=10" alt="Casa students">
+      </div>
+
+      <div class="col-md-4">
+        <img class="program-img"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqbvoURfIRgPZTj7wbgPorKrKGSxHuJxinIztApTOynw&s=10" alt="Casa classroom">
+      </div>
+
+      <div class="col-md-4">
+        <img class="program-img"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQH7NCkQMWSv8syOzbj8i1mkHxMLPEAgoMXsGmtsj60JA&s=10" alt="Casa activities">
+      </div>
+
+    </div>
+
+    <div class="text-center">
+      <a href="enroll.html" class="btn btn-obmc">Apply Now</a>
+    </div>
+
+  </div>
+</section>
+
+<section id="primary" class="py-5 border-bottom">
+  <div class="container">
+
+    <div class="text-center mx-auto mb-4" style="max-width:780px">
+      <h2 class="section-title">Primary Grade School Program</h2>
+      <h5 class="text-muted">(Grades 1 to 3 • Ages 6 to 8)</h5>
+
+      <p>
+        The Primary Grade School Program guides learners ages 6 to 8
+        as their imagination expands beyond the immediate environment,
+        introducing conceptual learning, foundational literacy and
+        numeracy, and collaborative discovery through Montessori materials.
+      </p>
+    </div>
+
+    <div class="row g-3 mb-4">
+      <div class="col-md-4">
+        <img class="program-img"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGdXXX5WSeYxfSGY_27YzuSbCNUJvuygmYQXpmsBWY4w&s" alt="Primary students">
+      </div>
+
+      <div class="col-md-4">
+        <img class="program-img"
+        src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/053bbc8c-f68a-4a6f-ac1e-73adfc595e01/HOME+1+-+RAF08085.jpg" alt="Primary classroom">
+      </div>
+
+      <div class="col-md-4">
+        <img class="program-img"
+        src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/308f6785-a4ae-4970-a7ef-8a3236344bff/JAR_2646a.jpg" alt="Primary activities">
+      </div>
+    </div>
+
+    <div class="text-center">
+      <a href="enroll.html" class="btn btn-obmc">Apply Now</a>
+    </div>
+
+  </div>
+</section>
+
+
+<section id="intermediate" class="py-5 border-bottom">
+  <div class="container">
+
+    <div class="text-center mx-auto mb-4" style="max-width:780px">
+      <h2 class="section-title">Intermediate Grade School Program</h2>
+      <h5 class="text-muted">(Grades 4 to 6 • Ages 9 to 12)</h5>
+
+      <p>
+        The Intermediate Grade School Program supports learners ages
+        9 to 12 in developing deeper research habits, analytical thinking,
+        and teamwork as they explore science, history, and broader
+        cultural and environmental connections.
+      </p>
+    </div>
+
+    <div class="row g-3 mb-4">
+      <div class="col-md-4">
+        <img class="program-img"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6_T-wA8ylkkYx9p3xh24FPxJHLWe8AkLDUCPprgWGhQ&s=10" alt="Intermediate students">
+      </div>
+
+      <div class="col-md-4">
+        <img class="program-img"
+        src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/308f6785-a4ae-4970-a7ef-8a3236344bff/JAR_2646a.jpg" alt="Intermediate classroom">
+      </div>
+
+      <div class="col-md-4">
+        <img class="program-img"
+        src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/0bd933b3-baff-49ad-a136-becbc219422a/JAR_3796a.jpg" alt="Intermediate activities">
+      </div>
+    </div>
+
+    <div class="text-center">
+      <a href="enroll.html" class="btn btn-obmc">Apply Now</a>
+    </div>
+
+  </div>
+</section>
+
+<section id="jhs" class="py-5 border-bottom">
+  <div class="container">
+
+    <div class="text-center mx-auto mb-4" style="max-width:780px">
+      <h2 class="section-title">Junior High School Program</h2>
+      <h5 class="text-muted">(Grades 7 to 10 • Ages 13 to 16)</h5>
+
+      <p>
+        Our Junior High School Program supports the emotional,
+        psychological, and social transformation of students from
+        ages 13 to 16 as they prepare for adult responsibilities.
+        The curriculum focuses on strengthening critical skills
+        like problem-solving, collaboration, and communication.
+      </p>
+    </div>
+
+    <div class="row g-3 mb-4">
+      <div class="col-md-4">
+        <img class="program-img"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNQD6Q_SVRJZ0wAJAvtVxaFjaD8BaumKeSvT2Lh5CQ-Q&s" alt="Junior High students">
+      </div>
+
+      <div class="col-md-4">
+        <img class="program-img"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU6KZCf2dwlLdOa9b860hJftAIEPrvqh3LUN9qTZtHUg&s" alt="Junior High classroom">
+      </div>
+
+      <div class="col-md-4">
+        <img class="program-img"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUc1Qd25WEOse45VVDgruhfgIHApaLHmalVxKJnhwZ5w&s=10" alt="Junior High activities">
+      </div>
+    </div>
+
+    <div class="text-center">
+      <a href="enroll.html" class="btn btn-obmc">Apply Now</a>
+    </div>
+
+  </div>
+</section>
+
+
+<section id="shs" class="py-5">
+  <div class="container">
+
+    <div class="text-center mx-auto mb-4" style="max-width:780px">
+      <h2 class="section-title">Senior High School Program</h2>
+      <h5 class="text-muted">(Grades 11 to 12 • Ages 17 to 18)</h5>
+
+      <p>
+        The Senior High School Program prepares learners ages 17 to 18
+        for university life, career pathways, and civic leadership
+        through specialized academic tracks, independent inquiry,
+        and real-world readiness.
+      </p>
+    </div>
+
+    <div class="row g-3 mb-4">
+      <div class="col-md-4">
+        <img class="program-img"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGLhnhRdoz4ilm57AFJQqD1i-tGWrkjz1oTMmK3Z9jVg&s=10" alt="Senior High students">
+      </div>
+
+      <div class="col-md-4">
+        <img class="program-img"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7GW610GKSR_5u5PwiMPpuqXkx3AqnP1FZQxtC72MJbg&s=10" alt="Senior High classroom">
+      </div>
+
+      <div class="col-md-4">
+        <img class="program-img"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL96frRXvlHXDC1yRmZqZ6NSse1MHZhjDOw-WrwDlw_A&s=10" alt="Senior High activities">
+      </div>
+    </div>
+
+    <div class="text-center">
+      <a href="enroll.html" class="btn btn-obmc">Apply Now</a>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+
+<footer class="py-4 mt-5">
+  <div class="container">
+
+    <div class="row gy-3">
+
+      <div class="col-md-6">
+        <h5 class="fw-bold">
+          Operation Brotherhood<br>Montessori Center
+        </h5>
+        <p class="small mb-0">
+          Educating future leaders since day one.
+        </p>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <h6 class="fw-bold">Location</h6>
+        <ul class="list-unstyled small">
+          <li>Angeles City, Pampanga</li>
+          <li>Fairview, Quezon City</li>
+          <li>Greenhills, San Juan City</li>
+          <li>B.F. Homes, Las Piñas City</li>
+          <li>Sta. Ana, Manila City</li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <h6 class="fw-bold">Contact</h6>
+        <ul class="list-unstyled small">
+          <li>+63 2 8722 9120 to 26</li>
+          <li>
+            <a href="mailto:info@obmontessori.edu.ph">
+              info@obmontessori.edu.ph
+            </a>
+          </li>
+          <li>
+            <a href="contact.html">Send us a message</a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <hr class="border-light">
+
+    <p class="text-center small mb-0">
+      &copy; 2026 OBMC Website Project – ICT 9 Group Project
+    </p>
+
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
